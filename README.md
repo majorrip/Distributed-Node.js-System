@@ -1,7 +1,3 @@
-Here’s a clean and professional **`README.md`** for your distributed Node.js system:
-
----
-
 # 🌐 Distributed Node.js System
 
 This project demonstrates a simple distributed system built using **Node.js** and **Express**, where nodes communicate with each other to process tasks. It also includes **metrics tracking** using Prometheus for analytics.
