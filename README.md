@@ -27,8 +27,8 @@ This project demonstrates a simple distributed system built using **Node.js** an
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/distributed-nodejs-system.git
-   cd distributed-nodejs-system
+   git clone https://github.com/majorrip/Distributed-Node.js-System.git
+   cd Distributed-Node.js-System
    ```
 
 2. **Install dependencies**
@@ -45,18 +45,24 @@ This system uses 3 nodes running on different ports.
 
 ### Start each node in a separate terminal:
 
+```bash
+# macOS / Linux
+PORT=3000 npm start
+PORT=3001 npm start
+PORT=3002 npm start
+```
+
 ```powershell
-# Node 1
-$env:PORT=3000
-node server.js
+# Windows PowerShell
+$env:PORT=3000; npm start
+$env:PORT=3001; npm start
+$env:PORT=3002; npm start
+```
 
-# Node 2
-$env:PORT=3001
-node server.js
+Then send a task to any node:
 
-# Node 3
-$env:PORT=3002
-node server.js
+```bash
+curl -X POST http://localhost:3000/task -H "Content-Type: application/json" -d '{"taskData":"hello"}'
 ```
 
 ---
@@ -155,7 +161,7 @@ To visualize these metrics:
 ## 📂 Project Structure
 
 ```
-distributed-nodejs-system/
+Distributed-Node.js-System/
 ├── server.js        # Main server code
 ├── package.json     # Dependencies and scripts
 └── README.md        # Project documentation

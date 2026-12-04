@@ -1,5 +1,5 @@
 const express = require('express');
-const axios = require('./node_modules/axios/index.d.cts');
+const axios = require('axios');
 const { v4: uuidv4 } = require('uuid');
 const client = require('prom-client');
 
